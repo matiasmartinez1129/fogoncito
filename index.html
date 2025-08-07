@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fogoncito - Pedí tu hamburguesa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍔 Fogoncito</h1>
+    <p>Las mejores hamburguesas a un clic</p>
+  </header>
+
+  <main>
+    <section class="menu">
+  <h2>Menú</h2>
+  <div class="cards-container">
+
+    <div class="card">
+      <img src="https://i.imgur.com/OK3fEGe.jpg" alt="Clásica Fogón">
+      <div class="card-info">
+        <h3>Clásica Fogón</h3>
+        <p>Pan artesanal, carne 120g, lechuga, tomate, cheddar</p>
+        <p class="precio">$2500</p>
+        <label><input type="checkbox" value="Clásica Fogón"> Seleccionar</label>
+        <input type="number" min="1" placeholder="Cantidad">
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/3YzR2Us.jpg" alt="Doble Bacon BBQ">
+      <div class="card-info">
+        <h3>Doble Bacon BBQ</h3>
+        <p>Doble carne, bacon crocante, cheddar, salsa BBQ</p>
+        <p class="precio">$3300</p>
+        <label><input type="checkbox" value="Doble Bacon BBQ"> Seleccionar</label>
+        <input type="number" min="1" placeholder="Cantidad">
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.imgur.com/yKNcBBr.jpg" alt="Veggie Deluxe">
+      <div class="card-info">
+        <h3>Veggie Deluxe</h3>
+        <p>Hamburguesa vegetal, lechuga, cebolla caramelizada, alioli</p>
+        <p class="precio">$2800</p>
+        <label><input type="checkbox" value="Veggie Deluxe"> Seleccionar</label>
+        <input type="number" min="1" placeholder="Cantidad">
+      </div>
+    </div>
+
+    <!-- Podés seguir agregando más cards iguales -->
+  </div>
+</section>
+
+
+    <section class="formulario">
+      <h2>Datos de entrega</h2>
+      <input type="text" id="nombre" placeholder="Tu nombre" required>
+      <input type="text" id="direccion" placeholder="Dirección" required>
+      <input type="text" id="telefono" placeholder="Tu número (opcional)">
+      <button id="enviarPedido">Enviar pedido por WhatsApp</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Fogoncito - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
