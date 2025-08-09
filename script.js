@@ -26,7 +26,7 @@ document.getElementById("enviarPedido").addEventListener("click", () => {
   }
 
   // Armamos el mensaje
-  let mensaje = `🛒 *Nuevo pedido desde Fogoncito*%0A`;
+  let mensaje = `🛒 *Nuevo pedido desde Hamburgueseria*%0A`;
   mensaje += productosSeleccionados.join('%0A');
   mensaje += `%0A%0A📍 *Dirección:* ${direccion}`;
   mensaje += `%0A👤 *Nombre:* ${nombre}`;
